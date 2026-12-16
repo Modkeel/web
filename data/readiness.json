@@ -225,9 +225,9 @@
    "yWSAtnfH",
    "ziOp6EO8",
    "jtmvUHXj",
+   "Y8uFrUil",
    "lfHFW1mp",
    "rUgZvGzi",
-   "Y8uFrUil",
    "x3HZvrj6",
    "smUP7V3r",
    "vBbPDuOs",
@@ -504,9 +504,9 @@
    "yWSAtnfH",
    "ziOp6EO8",
    "jtmvUHXj",
+   "Y8uFrUil",
    "2cMuAZAp",
    "lfHFW1mp",
-   "Y8uFrUil",
    "x3HZvrj6",
    "smUP7V3r",
    "vBbPDuOs",
@@ -599,8 +599,8 @@
    "vPNqo58Q",
    "XD7XOrAF",
    "t5W7Jfwy",
-   "W5rjEyqs",
    "OnlVIpq5",
+   "W5rjEyqs",
    "ZVzW5oNS",
    "67kVxsaO",
    "KUZAAwdD",
@@ -1055,7 +1055,7 @@
   "BVzZfTc1": {
    "slug": "entitytexturefeatures",
    "title": "[ETF] Entity Texture Features",
-   "downloads": 116451187,
+   "downloads": 116500657,
    "icon": "https://cdn.modrinth.com/data/BVzZfTc1/af683d206d50b05258d865b0d6e4aa2f2cee12f2_96.webp",
    "loaders": [
     "decoration",
@@ -1069,37 +1069,37 @@
     "26.3": {
      "neoforge": {
       "release": "2026-09-16",
-      "latest": "2026-12-09"
+      "latest": "2026-12-16"
      },
      "forge": {
       "release": "2026-11-29",
-      "latest": "2026-12-09"
+      "latest": "2026-12-16"
      },
      "fabric": {
       "release": "2026-09-16",
-      "latest": "2026-12-09"
+      "latest": "2026-12-16"
      },
      "quilt": {
       "release": "2026-09-16",
-      "latest": "2026-12-09"
+      "latest": "2026-12-16"
      }
     },
     "26.2": {
      "neoforge": {
       "release": "2026-06-17",
-      "latest": "2026-12-09"
+      "latest": "2026-12-16"
      },
      "forge": {
       "release": "2026-11-29",
-      "latest": "2026-12-09"
+      "latest": "2026-12-16"
      },
      "fabric": {
       "release": "2026-06-17",
-      "latest": "2026-12-09"
+      "latest": "2026-12-16"
      },
      "quilt": {
       "release": "2026-06-17",
-      "latest": "2026-12-09"
+      "latest": "2026-12-16"
      }
     }
    }
@@ -2076,7 +2076,7 @@
   "e0M1UDsY": {
    "slug": "collective",
    "title": "Collective",
-   "downloads": 74137564,
+   "downloads": 74185039,
    "icon": "https://cdn.modrinth.com/data/e0M1UDsY/f5e4fe9ac298e2c14591920d6bda937c566accd0_96.webp",
    "loaders": [
     "fabric",
@@ -2089,19 +2089,19 @@
     "26.3": {
      "fabric": {
       "release": "2026-09-19",
-      "latest": "2026-12-15"
+      "latest": "2026-12-16"
      },
      "forge": {
       "release": "2026-09-19",
-      "latest": "2026-12-15"
+      "latest": "2026-12-16"
      },
      "neoforge": {
       "release": "2026-09-19",
-      "latest": "2026-12-15"
+      "latest": "2026-12-16"
      },
      "quilt": {
       "release": "2026-09-19",
-      "latest": "2026-12-15"
+      "latest": "2026-12-16"
      }
     },
     "26.2": {
@@ -2971,7 +2971,7 @@
   "VSNURh3q": {
    "slug": "c2me-fabric",
    "title": "Concurrent Chunk Management Engine (Fabric)",
-   "downloads": 44093873,
+   "downloads": 44149833,
    "icon": "https://cdn.modrinth.com/data/VSNURh3q/3c2ce471054466712a44c8758a03e03bb868f93b_96.webp",
    "loaders": [
     "fabric",
@@ -3108,7 +3108,7 @@
   "rcTfTZr3": {
    "slug": "presence-footsteps",
    "title": "Presence Footsteps",
-   "downloads": 42615174,
+   "downloads": 42621017,
    "icon": "https://cdn.modrinth.com/data/rcTfTZr3/c08dc581f0bf3b729f86e962fa800463af86e9a2_96.webp",
    "loaders": [
     "decoration",
@@ -6266,7 +6266,7 @@
   "3qAYkBMB": {
    "slug": "polytone",
    "title": "Polytone",
-   "downloads": 20704542,
+   "downloads": 20717561,
    "icon": "https://cdn.modrinth.com/data/3qAYkBMB/828636188cd2427eb1158dd1e0bddd42d318ccbf_96.webp",
    "loaders": [
     "fabric",
@@ -8091,6 +8091,49 @@
    ],
    "builds": {}
   },
+  "Y8uFrUil": {
+   "slug": "ukulib",
+   "title": "ukulib",
+   "downloads": 16031948,
+   "icon": "https://cdn.modrinth.com/data/Y8uFrUil/3306adc6d3ba21b11bb14f06f00c21cd5f47e506.webp",
+   "loaders": [
+    "fabric",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "builds": {
+    "26.3": {
+     "neoforge": {
+      "release": "2026-09-15",
+      "latest": "2026-10-30"
+     },
+     "fabric": {
+      "release": "2026-09-15",
+      "latest": "2026-10-30"
+     },
+     "quilt": {
+      "release": "2026-09-15",
+      "latest": "2026-10-30"
+     }
+    },
+    "26.2": {
+     "neoforge": {
+      "release": "2026-06-16",
+      "latest": "2026-06-17"
+     },
+     "fabric": {
+      "release": "2026-06-16",
+      "latest": "2026-06-17"
+     },
+     "quilt": {
+      "release": "2026-06-16",
+      "latest": "2026-06-17"
+     }
+    }
+   }
+  },
   "lfHFW1mp": {
    "slug": "journeymap",
    "title": "JourneyMap",
@@ -8167,49 +8210,6 @@
     "food"
    ],
    "builds": {}
-  },
-  "Y8uFrUil": {
-   "slug": "ukulib",
-   "title": "ukulib",
-   "downloads": 16014644,
-   "icon": "https://cdn.modrinth.com/data/Y8uFrUil/3306adc6d3ba21b11bb14f06f00c21cd5f47e506.webp",
-   "loaders": [
-    "fabric",
-    "library",
-    "neoforge",
-    "quilt",
-    "utility"
-   ],
-   "builds": {
-    "26.3": {
-     "neoforge": {
-      "release": "2026-09-15",
-      "latest": "2026-10-30"
-     },
-     "fabric": {
-      "release": "2026-09-15",
-      "latest": "2026-10-30"
-     },
-     "quilt": {
-      "release": "2026-09-15",
-      "latest": "2026-10-30"
-     }
-    },
-    "26.2": {
-     "neoforge": {
-      "release": "2026-06-16",
-      "latest": "2026-06-17"
-     },
-     "fabric": {
-      "release": "2026-06-16",
-      "latest": "2026-06-17"
-     },
-     "quilt": {
-      "release": "2026-06-16",
-      "latest": "2026-06-17"
-     }
-    }
-   }
   },
   "x3HZvrj6": {
    "slug": "immersive-aircraft",
@@ -11312,7 +11312,7 @@
   "WBvnqHfV": {
    "slug": "natures-spirit",
    "title": "Nature's Spirit",
-   "downloads": 11071220,
+   "downloads": 11072923,
    "icon": "https://cdn.modrinth.com/data/WBvnqHfV/18a231be7363cacb9411c5dd5f0e803f3bbf9997.webp",
    "loaders": [
     "adventure",
@@ -11577,23 +11577,10 @@
    ],
    "builds": {}
   },
-  "W5rjEyqs": {
-   "slug": "spartan-shields",
-   "title": "Spartan Shields",
-   "downloads": 10934979,
-   "icon": "https://cdn.modrinth.com/data/W5rjEyqs/c8175d71a1936dd278092f0e0767f70607369fea_96.webp",
-   "loaders": [
-    "equipment",
-    "forge",
-    "game-mechanics",
-    "neoforge"
-   ],
-   "builds": {}
-  },
   "OnlVIpq5": {
    "slug": "zfastnoise",
    "title": "Fast Noise",
-   "downloads": 10926413,
+   "downloads": 10942450,
    "icon": "https://cdn.modrinth.com/data/OnlVIpq5/6f2393cd87c37ef685efb82aacc5b0c9fae0c28d.png",
    "loaders": [
     "fabric",
@@ -11606,14 +11593,14 @@
    "builds": {
     "26.3": {
      "fabric": {
-      "release": "2026-09-28",
-      "latest": "2026-11-13",
-      "pre": "2026-09-15"
+      "pre": "2026-09-15",
+      "latest": "2026-12-16",
+      "release": "2026-09-28"
      },
      "quilt": {
-      "release": "2026-09-28",
-      "latest": "2026-11-13",
-      "pre": "2026-09-15"
+      "pre": "2026-09-15",
+      "latest": "2026-12-16",
+      "release": "2026-09-28"
      }
     },
     "26.2": {
@@ -11634,6 +11621,19 @@
      }
     }
    }
+  },
+  "W5rjEyqs": {
+   "slug": "spartan-shields",
+   "title": "Spartan Shields",
+   "downloads": 10934979,
+   "icon": "https://cdn.modrinth.com/data/W5rjEyqs/c8175d71a1936dd278092f0e0767f70607369fea_96.webp",
+   "loaders": [
+    "equipment",
+    "forge",
+    "game-mechanics",
+    "neoforge"
+   ],
+   "builds": {}
   },
   "ZVzW5oNS": {
    "slug": "incendium",
